@@ -6,7 +6,7 @@ import { env } from "cloudflare:workers";
 import { buildCard, serveCard } from "./stats.ts";
 
 export default {
-  async fetch(req, _env, ctx) {
+  async fetch(req, _env, ctx): Promise<Response> {
     if (req.method !== "GET") return new Response("Not found", { status: 404 });
     return serveCard(req, {
       kv: env.CARD_KV,
