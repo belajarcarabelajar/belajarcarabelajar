@@ -410,7 +410,6 @@ describe("github repo links", () => {
 /** Verified homepages: `gh api repos/belajarcarabelajar/<name>` 2026-10-04. */
 const PRIVATE_WEBSITES = {
   snipset: "https://snipset.belajarcarabelajar.com",
-  satset: "https://satset.belajarcarabelajar.com",
   ratecard: "https://ratecard.belajarcarabelajar.com",
   "flash-course": "https://course.belajarcarabelajar.com/",
   "belajarcarabelajar-app": "https://app.belajarcarabelajar.com/",
@@ -484,15 +483,15 @@ describe("T3 — private-with-website set", () => {
     });
   }
 
-  test("with-website set holds exactly the 5 repos with a live homepage", () => {
+  test("with-website set holds exactly the 4 repos with a live homepage", () => {
     expect([...PRIVATE_REPOS_WITH_WEBSITE].sort()).toEqual(Object.keys(PRIVATE_WEBSITES).sort());
   });
 });
 
 describe("T3 — set integrity", () => {
-  test("denylist is exactly 24, with-website exactly 5, and the two are disjoint", () => {
+  test("denylist is exactly 24, with-website exactly 4, and the two are disjoint", () => {
     expect(PRIVATE_REPOS_WITHOUT_WEBSITE.size).toBe(24);
-    expect(PRIVATE_REPOS_WITH_WEBSITE.size).toBe(5);
+    expect(PRIVATE_REPOS_WITH_WEBSITE.size).toBe(4);
     const overlap = [...PRIVATE_REPOS_WITHOUT_WEBSITE].filter((n) =>
       PRIVATE_REPOS_WITH_WEBSITE.has(n),
     );
