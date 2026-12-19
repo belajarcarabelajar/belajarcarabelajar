@@ -7,9 +7,13 @@ Founder, [BCB Academy](https://belajarcarabelajar.com). I build tools that help 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F97316?style=flat-square&logo=cloudflare&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 <!-- section: starthere -->
-## Start Here
+## Main Project: vivera
+🧬 **[vivera](https://github.com/belajarcarabelajar/vivera)** is a skill pipeline that takes AI coding agents (Claude Code, OpenCode) from idea to merged pull request: brainstorm, plan, human approval gate, strict TDD, subagent execution, verification, and a session-close debt sweep.
+
+`git clone https://github.com/belajarcarabelajar/vivera && cd vivera && ./install.sh`
+
+### Start Here
 - ✂️ **[Snipset](https://snipset.belajarcarabelajar.com)** - offline-first desktop: text expander, clipboard history, journal, Pomodoro
-- 🧬 **[vivera](https://github.com/belajarcarabelajar/vivera)** - AI coding-agent pipeline with approval gates, TDD, and verification
 - 📖 **[pubmy](https://github.com/belajarcarabelajar/pubmy)** - turn PDFs, scans, Office docs, and comics into Kindle-ready EPUB, offline
 - 🎓 **[BCB Academy](https://belajarcarabelajar.com)** - courses and e-books on learning how to learn
 
@@ -21,8 +25,8 @@ Founder, [BCB Academy](https://belajarcarabelajar.com). I build tools that help 
 
 <!-- section: what-im-doing -->
 ## What I'm Doing
-- 🔨 Shipping Snipset and vivera, one small release at a time
-- 🤖 Building with AI coding agents (Claude Code, OpenCode) through vivera: plan, approval gate, TDD, verification
+- 🚀 Shipping vivera and building all my projects with it, through Claude Code and OpenCode: plan, approval gate, TDD, verification
+- 🔨 Shipping Snipset, one small release at a time
 - ✍️ Writing about meta-learning on [belajarcarabelajar.com/blog](https://belajarcarabelajar.com/blog)
 
 <!-- section: projects-flagship -->
