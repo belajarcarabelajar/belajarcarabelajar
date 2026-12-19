@@ -22,13 +22,14 @@ Founder, [BCB Academy](https://belajarcarabelajar.com). I build tools that help 
 <!-- section: what-im-doing -->
 ## What I'm Doing
 - 🔨 Shipping Snipset and vivera, one small release at a time
+- 🤖 Building with AI coding agents (Claude Code, OpenCode) through vivera: plan, approval gate, TDD, verification
 - ✍️ Writing about meta-learning on [belajarcarabelajar.com/blog](https://belajarcarabelajar.com/blog)
 
 <!-- section: projects-flagship -->
 ## More Projects
 
 ### Flagship Products
-- ⚡ **[satset](https://satset.belajarcarabelajar.com)** - end-to-end encrypted notes with Telegram integration and Obsidian sync
+- ⚡ **[satset](https://satset.belajarcarabelajar.com)** - end-to-end encrypted notes with Telegram integration, a CLI, and an MCP server for AI agents ([source](https://github.com/belajarcarabelajar/satset))
 - 💳 **[ratecard](https://ratecard.belajarcarabelajar.com)** - creator rate card with auto-synced social metrics
 - 🎓 **[flash-course](https://course.belajarcarabelajar.com/)** - e-course on meta-learning
 - 📱 **[belajarcarabelajar-app](https://app.belajarcarabelajar.com/)** - spaced-repetition study platform with active recall
@@ -38,12 +39,12 @@ Founder, [BCB Academy](https://belajarcarabelajar.com). I build tools that help 
 - 📚 [dawnbook](https://github.com/belajarcarabelajar/dawnbook) - collaborative education-book publishing on Markdown and mdBook
 - 📊 [rasalytics](https://github.com/belajarcarabelajar/rasalytics) - YouTube comment sentiment analysis for Indonesian and English
 - 🧪 [jatimetri](https://github.com/belajarcarabelajar/jatimetri) - psychology-based potential assessment on React and Cloudflare Workers
-- 🔄 [satset-obsidian-sync](https://github.com/belajarcarabelajar/satset-obsidian-sync) - encrypted Satset notes synced into Obsidian
 
 <!-- section: projects-ai -->
 ### AI & Automation
 - 🧠 [adaptiva](https://github.com/belajarcarabelajar/adaptiva) - Gemini-powered learning paths, quizzes, and tutoring
 - ⏳ [time-capsule](https://github.com/belajarcarabelajar/time-capsule) - AI-driven historical time-travel simulation
+- 📝 [thesis-assistant](https://github.com/belajarcarabelajar/thesis-assistant) - Claude Code plugin for master's thesis work: Chapter 4, APA sources, supervisor revisions, defense deck
 
 <!-- section: projects-tools -->
 ### Tools & Distribution
