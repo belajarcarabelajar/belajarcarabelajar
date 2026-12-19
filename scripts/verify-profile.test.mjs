@@ -718,7 +718,7 @@ describe("T3 — eligibility classification (--rules asserts the decision)", () 
     expect(classifyRepoLink("snipset-cli")).toBe("PUBLIC");
     expect(classifyRepoLink("pubmy")).toBe("PUBLIC");
     expect(classifyRepoLink("snipset")).toBe("PRIVATE_WITH_WEBSITE");
-    expect(classifyRepoLink("satset")).toBe("PRIVATE_WITH_WEBSITE");
+    expect(classifyRepoLink("satset")).toBe("PUBLIC");
     expect(classifyRepoLink("berdu")).toBe("DENIED");
     expect(classifyRepoLink("obsidian-vault")).toBe("DENIED");
     expect(classifyRepoLink("winget-pkgs")).toBe("DENIED");

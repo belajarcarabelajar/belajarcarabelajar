@@ -98,10 +98,12 @@ export const KNOWN_PUBLIC_REPOS = new Set([
   "jatimetri",
   "pubmy",
   "rasalytics",
+  "satset", // public since 2026-12 (gh repo list 2026-12-19)
   "satset-obsidian-sync",
   "scoop-snipset",
   "snipset-assets",
   "snipset-cli",
+  "thesis-assistant", // public, verified 2026-12-19
   "time-capsule",
   "vivera",
 ]);
@@ -149,7 +151,6 @@ export const PRIVATE_REPOS_WITHOUT_WEBSITE = new Set([
  */
 export const PRIVATE_REPOS_WITH_WEBSITE = new Set([
   "snipset", // https://snipset.belajarcarabelajar.com
-  "satset", // https://satset.belajarcarabelajar.com
   "ratecard", // https://ratecard.belajarcarabelajar.com
   "flash-course", // https://course.belajarcarabelajar.com/
   "belajarcarabelajar-app", // https://app.belajarcarabelajar.com/
